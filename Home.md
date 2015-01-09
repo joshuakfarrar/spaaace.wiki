@@ -9,3 +9,4 @@ I hope to have an opportunity to try more of these out and review them. Currentl
 * [PhysicsJS](https://github.com/wellcaffeinated/PhysicsJS)
 * [Phaser "Physics"](https://github.com/photonstorm/phaser/tree/master/src/physics)
 * [Matter.js](http://brm.io/matter-js/)
+* [Box2DJS](http://box2d-js.sourceforge.net/)
